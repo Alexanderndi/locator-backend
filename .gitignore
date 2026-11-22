@@ -3,7 +3,6 @@ dist/
 uploads/
 *.db
 *.db-*
-.env
 coverage/
 .vercel
-.env*
+config.bat
